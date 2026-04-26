@@ -1,0 +1,9 @@
+Pre_activated_72h,Post_activated_72h,Naive_72h,Pre_activated_48h,Factor
+1.05,1.0,0.95,1.05,Ref_spot
+0.95,0.96,0.93,1.02,Ref_spot
+0.99,0.96,0.97,0.85,Ref_spot
+1.05,0.99,0.97,0.87,Ref_spot
+0.97,1.05,1.09,1.12,Ref_spot
+0.99,1.03,1.09,1.1,Ref_spot
+0.01,0.0,0.0,0.01,Neg_ctrl
+0.01,0.0,0.0,0.01,Neg_ctrl
